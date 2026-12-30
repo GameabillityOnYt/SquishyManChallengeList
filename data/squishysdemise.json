@@ -78,9 +78,16 @@
         {
             
             "user": "MrBudiman",
-            "link": " https://youtu.be/TsrEfu9WNrY",
+            "link": "https://youtu.be/TsrEfu9WNrY",
             "percent": 100,
             "hz": 60
+        },
+        {
+            
+            "user": "capybaracat23",
+            "link": "https://youtu.be/aD2QtfLpm-U",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
