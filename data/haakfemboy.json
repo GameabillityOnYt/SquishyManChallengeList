@@ -113,9 +113,15 @@
         },
         {
             "user": "Fougy",
-            "link": " https://youtu.be/pXX33NnrqeE",
+            "link": "https://youtu.be/pXX33NnrqeE",
             "percent": 100,
             "hz": 280
+        },
+        {
+            "user": "Napsock",
+            "link": "https://youtu.be/S4p223FVEUc",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
